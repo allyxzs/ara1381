@@ -1,0 +1,34 @@
+{
+  "stories": [
+    {
+      "title": "A travessia de Maria",
+      "ancestor": "Maria Rossi",
+      "place": "Santos",
+      "year": 1912,
+      "theme": "migração",
+      "minutes": 12,
+      "emotion": 92,
+      "sources": 3
+    },
+    {
+      "title": "A oficina do avô",
+      "ancestor": "João Almeida",
+      "place": "São Paulo",
+      "year": 1948,
+      "theme": "trabalho",
+      "minutes": 8,
+      "emotion": 80,
+      "sources": 2
+    },
+    {
+      "title": "A casa da colina",
+      "ancestor": "Ana Souza",
+      "place": "Ouro Preto",
+      "year": 1890,
+      "theme": "moradia",
+      "minutes": 25,
+      "emotion": 70,
+      "sources": 0
+    }
+  ]
+}
